@@ -4,13 +4,13 @@ body {
     margin: 0;
     padding: 0;
     background-color: #ffffff;
-    color: #222222;
+    color: #1a1a1a;
     line-height: 1.6;
 }
 
 /* Header & Navigation */
 header {
-    background-color: #c8102e; /* ደመቅ ያለ ቀይ */
+    background-color: #0a2540; /* ጥቁር / ደመቅ ያለ ሰማያዊ */
     color: #ffffff;
     padding: 22px 10px;
     text-align: center;
@@ -24,11 +24,11 @@ header h1 {
 header p {
     margin: 6px 0 0;
     font-size: 16px;
-    color: #ffe6e6;
+    color: #dbeafe;
 }
 
 nav {
-    background-color: #9e0b22;
+    background-color: #103c68; /* ደመቅ ያለ ሰማያዊ */
     text-align: center;
     padding: 12px 0;
 }
@@ -43,7 +43,7 @@ nav a {
 
 nav a:hover {
     text-decoration: underline;
-    color: #ffcccc;
+    color: #93c5fd;
 }
 
 /* Main Content Container */
@@ -53,13 +53,13 @@ nav a:hover {
     margin: 25px auto;
     background-color: #ffffff;
     padding: 25px;
-    border: 1px solid #e6e6e6;
+    border: 1px solid #d1d5db;
     border-radius: 6px;
 }
 
 h2 {
-    color: #c8102e;
-    border-bottom: 2px solid #c8102e;
+    color: #0a2540;
+    border-bottom: 2px solid #0a2540;
     padding-bottom: 6px;
 }
 
@@ -70,12 +70,12 @@ h2 {
     object-fit: cover;
     border-radius: 6px;
     margin-bottom: 20px;
-    border: 2px solid #c8102e;
+    border: 2px solid #0a2540;
 }
 
 .banner {
-    background-color: #fff5f5;
-    border-left: 5px solid #c8102e;
+    background-color: #f0f7ff;
+    border-left: 5px solid #0a2540;
     padding: 15px 20px;
     margin-bottom: 20px;
 }
@@ -84,7 +84,7 @@ h2 {
 .place-card {
     display: flex;
     gap: 18px;
-    border: 1px solid #e0e0e0;
+    border: 1px solid #d1d5db;
     padding: 15px;
     margin-bottom: 18px;
     border-radius: 6px;
@@ -97,13 +97,13 @@ h2 {
     height: 150px;
     object-fit: cover;
     border-radius: 5px;
-    border: 1px solid #cccccc;
+    border: 1px solid #0a2540;
     flex-shrink: 0;
 }
 
 .place-card h3 {
     margin-top: 0;
-    color: #c8102e;
+    color: #0a2540;
 }
 
 @media (max-width: 650px) {
@@ -118,11 +118,11 @@ h2 {
 
 /* General Cards & Tables */
 .card {
-    border: 1px solid #e0e0e0;
+    border: 1px solid #d1d5db;
     padding: 15px;
     margin-bottom: 15px;
     border-radius: 5px;
-    background-color: #fffafa;
+    background-color: #f8fbff;
 }
 
 table {
@@ -132,11 +132,11 @@ table {
 }
 
 table, th, td {
-    border: 1px solid #dddddd;
+    border: 1px solid #cbd5e1;
 }
 
 th {
-    background-color: #c8102e;
+    background-color: #0a2540;
     color: #ffffff;
     padding: 10px;
     text-align: left;
@@ -151,19 +151,20 @@ form label {
     display: block;
     margin-top: 12px;
     font-weight: bold;
+    color: #0a2540;
 }
 
 form input, form select {
     width: 100%;
     padding: 9px;
     margin-top: 5px;
-    border: 1px solid #bbbbbb;
+    border: 1px solid #94a3b8;
     border-radius: 4px;
     box-sizing: border-box;
 }
 
 button {
-    background-color: #c8102e;
+    background-color: #0a2540;
     color: #ffffff;
     padding: 11px 22px;
     border: none;
@@ -175,22 +176,22 @@ button {
 }
 
 button:hover {
-    background-color: #9e0b22;
+    background-color: #103c68;
 }
 
 /* QR Code Box */
 .qr-box {
     margin-top: 20px;
     padding: 15px;
-    border: 2px dashed #c8102e;
+    border: 2px dashed #0a2540;
     text-align: center;
-    background-color: #fff5f5;
+    background-color: #f0f7ff;
     display: none;
 }
 
 /* Footer & Student Details */
 footer {
-    background-color: #c8102e;
+    background-color: #0a2540;
     color: #ffffff;
     text-align: center;
     padding: 20px 10px;
@@ -200,10 +201,9 @@ footer {
 
 .student-info {
     background-color: #ffffff;
-    color: #c8102e;
+    color: #0a2540;
     padding: 10px 15px;
     margin-top: 10px;
     border-radius: 4px;
     display: inline-block;
     font-weight: bold;
-}
