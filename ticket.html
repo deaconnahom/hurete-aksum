@@ -23,7 +23,11 @@
 
 <div class="container">
     <h2>የጉዞ ትኬት ይቁረጡ</h2>
-    <p>መረጃዎን በትክክል በመሙላት ትኬትዎን ይቁረጡ። በመነሻ ቀን (ከአንድ ሳምንት በኋላ ጠዋት) የሚመጣልዎትን QR Code በስልክዎ ያሳዩ።</p>
+    <p>
+        በዚህ ገጽ ላይ ሙሉ ስምዎን፣ የተማሪ መታወቂያ ቁጥርዎን እና ስልክ ቁጥርዎን በማስገባት የጉዞ ትኬትዎን መቁረጥ ይችላሉ። 
+        ትኬት ሲቆርጡ የሚዘጋጅልዎት <strong>QR Code</strong> የመቀመጫ ቁጥርዎን እና ምዝገባዎን የሚያረጋግጥ ሲሆን፣ 
+        በጉዞው ዕለት በአስተባባሪዎች ስልክ Scan ተደርጎ ወደ መኪና እንዲገቡ ያደርጋል።
+    </p>
 
     <form id="ticketForm" onsubmit="generateTicket(event)">
         <label for="fullname">ሙሉ ስም (Full Name):</label>
@@ -33,7 +37,7 @@
         <input type="text" id="studentid" required placeholder="ለምሳሌ፡ ugr/207659/17">
 
         <label for="phone">ስልክ ቁጥር (Phone Number):</label>
-        <input type="tel" id="phone" required placeholder="09...">
+        <input type="tel" id="phone" required placeholder="0996947722">
 
         <label for="gubae">የሚማሩበት ካምፓስ:</label>
         <select id="gubae">
@@ -45,7 +49,6 @@
         <button type="submit">ትኬት ቁረጥ እና QR Code አውጣ</button>
     </form>
 
-    <!-- ትኬቱ ሲቆረጥ የሚታይ QR Code ክፍል -->
     <div id="qrResult" class="qr-box">
         <h3>እንኳን ደስ አለዎት! የጉዞ ትኬትዎ ተዘጋጅቷል</h3>
         <p id="passengerDetails"></p>
