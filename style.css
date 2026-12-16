@@ -3,38 +3,38 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #f9f7f2;
-    color: #333333;
+    background-color: #ffffff;
+    color: #222222;
     line-height: 1.6;
 }
 
 /* Header & Navigation */
 header {
-    background-color: #5c1a1b; /* መንፈሳዊ ወይን ጠጅ ቀለም */
-    color: white;
-    padding: 20px 10px;
+    background-color: #c8102e; /* ደመቅ ያለ ቀይ */
+    color: #ffffff;
+    padding: 22px 10px;
     text-align: center;
 }
 
 header h1 {
     margin: 0;
-    font-size: 28px;
+    font-size: 30px;
 }
 
 header p {
-    margin: 5px 0 0;
-    font-size: 15px;
-    color: #f3d299;
+    margin: 6px 0 0;
+    font-size: 16px;
+    color: #ffe6e6;
 }
 
 nav {
-    background-color: #3d1011;
+    background-color: #9e0b22;
     text-align: center;
     padding: 12px 0;
 }
 
 nav a {
-    color: white;
+    color: #ffffff;
     text-decoration: none;
     margin: 0 15px;
     font-weight: bold;
@@ -42,42 +42,87 @@ nav a {
 }
 
 nav a:hover {
-    color: #f3d299;
     text-decoration: underline;
+    color: #ffcccc;
 }
 
 /* Main Content Container */
 .container {
-    width: 85%;
-    max-width: 950px;
+    width: 88%;
+    max-width: 960px;
     margin: 25px auto;
-    background-color: white;
+    background-color: #ffffff;
     padding: 25px;
-    border: 1px solid #dddddd;
-    border-radius: 5px;
+    border: 1px solid #e6e6e6;
+    border-radius: 6px;
 }
 
 h2 {
-    color: #5c1a1b;
-    border-bottom: 2px solid #d4af37;
-    padding-bottom: 5px;
+    color: #c8102e;
+    border-bottom: 2px solid #c8102e;
+    padding-bottom: 6px;
 }
 
-/* Banner Box on Home Page */
+/* Hero Image & Banner on Home Page */
+.hero-img {
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border: 2px solid #c8102e;
+}
+
 .banner {
-    background-color: #fdf6e7;
-    border-left: 5px solid #d4af37;
+    background-color: #fff5f5;
+    border-left: 5px solid #c8102e;
     padding: 15px 20px;
     margin-bottom: 20px;
 }
 
-/* Cards & Tables */
+/* Cards with Images (Places Page) */
+.place-card {
+    display: flex;
+    gap: 18px;
+    border: 1px solid #e0e0e0;
+    padding: 15px;
+    margin-bottom: 18px;
+    border-radius: 6px;
+    background-color: #ffffff;
+    align-items: center;
+}
+
+.place-card img {
+    width: 220px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid #cccccc;
+    flex-shrink: 0;
+}
+
+.place-card h3 {
+    margin-top: 0;
+    color: #c8102e;
+}
+
+@media (max-width: 650px) {
+    .place-card {
+        flex-direction: column;
+    }
+    .place-card img {
+        width: 100%;
+        height: 200px;
+    }
+}
+
+/* General Cards & Tables */
 .card {
     border: 1px solid #e0e0e0;
     padding: 15px;
     margin-bottom: 15px;
-    border-radius: 4px;
-    background-color: #fafafa;
+    border-radius: 5px;
+    background-color: #fffafa;
 }
 
 table {
@@ -87,12 +132,12 @@ table {
 }
 
 table, th, td {
-    border: 1px solid #cccccc;
+    border: 1px solid #dddddd;
 }
 
 th {
-    background-color: #5c1a1b;
-    color: white;
+    background-color: #c8102e;
+    color: #ffffff;
     padding: 10px;
     text-align: left;
 }
@@ -110,7 +155,7 @@ form label {
 
 form input, form select {
     width: 100%;
-    padding: 8px;
+    padding: 9px;
     margin-top: 5px;
     border: 1px solid #bbbbbb;
     border-radius: 4px;
@@ -118,34 +163,35 @@ form input, form select {
 }
 
 button {
-    background-color: #5c1a1b;
-    color: white;
-    padding: 10px 20px;
+    background-color: #c8102e;
+    color: #ffffff;
+    padding: 11px 22px;
     border: none;
     border-radius: 4px;
     margin-top: 15px;
     cursor: pointer;
     font-size: 16px;
+    font-weight: bold;
 }
 
 button:hover {
-    background-color: #7a2325;
+    background-color: #9e0b22;
 }
 
 /* QR Code Box */
 .qr-box {
     margin-top: 20px;
     padding: 15px;
-    border: 2px dashed #5c1a1b;
+    border: 2px dashed #c8102e;
     text-align: center;
-    background-color: #fdf6e7;
-    display: none; /* ትኬት ሲቆረጥ ይታያል */
+    background-color: #fff5f5;
+    display: none;
 }
 
 /* Footer & Student Details */
 footer {
-    background-color: #2b2b2b;
-    color: white;
+    background-color: #c8102e;
+    color: #ffffff;
     text-align: center;
     padding: 20px 10px;
     margin-top: 30px;
@@ -153,9 +199,11 @@ footer {
 }
 
 .student-info {
-    background-color: #3a3a3a;
-    padding: 10px;
+    background-color: #ffffff;
+    color: #c8102e;
+    padding: 10px 15px;
     margin-top: 10px;
     border-radius: 4px;
     display: inline-block;
+    font-weight: bold;
 }
