@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ትኬት መቁረጫ - ሑረተ አክሱም</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>ሑረተ አክሱም (Hurete Aksum)</h1>
+    <p>የጉዞ ትኬት መመዝገቢያ እና QR Code መቀበያ</p>
+</header>
+
+<nav>
+    <a href="index.html">መነሻ (Home)</a>
+    <a href="program.html">የጉዞ ፕሮግራም</a>
+    <a href="places.html">የሚጎበኙ ቦታዎች</a>
+    <a href="ticket.html">ትኬት መቁረጫ (QR)</a>
+    <a href="about.html">ስለ ጉባኤው</a>
+</nav>
+
+<div class="container">
+    <h2>የጉዞ ትኬት ይቁረጡ</h2>
+    <p>መረጃዎን በትክክል በመሙላት ትኬትዎን ይቁረጡ። በመነሻ ቀን (ከአንድ ሳምንት በኋላ ጠዋት) የሚመጣልዎትን QR Code በስልክዎ ያሳዩ።</p>
+
+    <form id="ticketForm" onsubmit="generateTicket(event)">
+        <label for="fullname">ሙሉ ስም (Full Name):</label>
+        <input type="text" id="fullname" required placeholder="ለምሳሌ፡ ናሆም ገብረመድኅን">
+
+        <label for="studentid">የተማሪ መታወቂያ ቁጥር (Student ID):</label>
+        <input type="text" id="studentid" required placeholder="ለምሳሌ፡ ugr/207659/17">
+
+        <label for="phone">ስልክ ቁጥር (Phone Number):</label>
+        <input type="tel" id="phone" required placeholder="09...">
+
+        <label for="gubae">የሚማሩበት ካምፓስ:</label>
+        <select id="gubae">
+            <option value="እንዳ ኢየሱስ ግቢ ጉባኤ">እንዳ ኢየሱስ ግቢ ጉባኤ (ዋና)</option>
+            <option value="ዓዲ ሐቂ ግቢ ጉባኤ">ዓዲ ሐቂ ግቢ ጉባኤ</option>
+            <option value="ዓይደር ግቢ ጉባኤ">ዓይደር ግቢ ጉባኤ</option>
+        </select>
+
+        <button type="submit">ትኬት ቁረጥ እና QR Code አውጣ</button>
+    </form>
+
+    <!-- ትኬቱ ሲቆረጥ የሚታይ QR Code ክፍል -->
+    <div id="qrResult" class="qr-box">
+        <h3>እንኳን ደስ አለዎት! የጉዞ ትኬትዎ ተዘጋጅቷል</h3>
+        <p id="passengerDetails"></p>
+        <img id="qrImage" src="" alt="Ticket QR Code">
+        <p><strong>ማሳሰቢያ፡</strong> ይህንን QR Code ፎቶ (Screenshot) በማንሳት ከአንድ ሳምንት በኋላ ጠዋት 12:00 ሰዓት መነሻ ቦታ ላይ ያሳዩ።</p>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2019 ዓ.ም (2026) ሑረተ አክሱም - እንዳ ኢየሱስ ግቢ ጉባኤ (መቀለ)</p>
+</footer>
+
+<script>
+    function generateTicket(event) {
+        event.preventDefault();
+        var name = document.getElementById("fullname").value;
+        var id = document.getElementById("studentid").value;
+        var phone = document.getElementById("phone").value;
+        var campus = document.getElementById("gubae").value;
+
+        var ticketText = "Hurete Aksum | Name: " + name + " | ID: " + id + " | Phone: " + phone + " | " + campus;
+        var qrUrl = "https://qrserver.com" + encodeURIComponent(ticketText);
+
+        document.getElementById("passengerDetails").innerHTML = 
+            "<strong>ተጓዥ፡</strong> " + name + " (" + id + ")<br><strong>ካምፓስ፡</strong> " + campus;
+        document.getElementById("qrImage").src = qrUrl;
+        document.getElementById("qrResult").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
